@@ -1,0 +1,48 @@
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# Compiled files
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+
+# Debug files
+*.pdb
+*.ilk
+*.dSYM/
+
+# CMake build files
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.idea/
+
+# Logs
+*.log
